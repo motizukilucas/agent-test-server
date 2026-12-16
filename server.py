@@ -21,7 +21,7 @@ class RequestHandler(BaseHTTPRequestHandler):
 
     def do_GET(self):
         if self.path == "/":
-            self._send(200, "Hello, world!\n", "text/plain; charset=utf-8")
+            self._send(200, "Hello, there!\n", "text/plain; charset=utf-8")
         elif self.path == "/health":
             self._send(200, json.dumps({"status": "ok"}), "application/json")
         else:
