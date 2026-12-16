@@ -93,9 +93,9 @@ Trello: <card URL>
 
 ## Project commands
 
-_The repository is new and has no code yet. Update this section once a stack is chosen._
+Python 3 (standard library only, no runtime dependencies).
 
-- Install: `TBD`
-- Test: `TBD`
-- Lint: `TBD`
-- Build / run: `TBD`
+- Install: none required (dev lint tool: `pip install ruff`)
+- Test: `python3 -m unittest discover -s tests -t .`
+- Lint: `ruff check . && ruff format --check .`
+- Build / run: `python3 server.py [--host 127.0.0.1] [--port 8000]`
